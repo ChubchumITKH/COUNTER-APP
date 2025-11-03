@@ -1,0 +1,25 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML , TailWind CSS and JavaScript">
+    <meta name="description" content="create counter app using HTML , TailWind CSS and JavaScript">
+    <title>Counter App</title>
+    <link rel="icon" href="./image/web.png">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <section class="w-full h-screen flex justify-center items-center bg-no-repeat bg-cover bg-center bg-[url('https://wallpapers.com/images/hd/magic-moon-5m7a0f355c84rl5b.jpg')]">
+        <article class=" p-9 bg-[rgba(130,144,255,0.1)] flex gap-6 flex-col justify-center items-center border-l-[1px] border-r-[1px] border-r-fuchsia-400 border-b-[1px] border-b-red-400 border-t-[1px] border-t-red-400 border-l-fuchsia-400 rounded-xl backdrop-blur-[5px] shadow-2xl shadow-fuchsia-200 select-none">
+            <h2 class="uppercase text-2xl bg-[rgb(239,44,226,0.9)] border-[1px] border-fuchsia-500 font-serif w-full text-center rounded-full font-bold py-1 tracking-[10px] bg-[linear-gradient(to_left,_red,_blue,_orange,_red)] bg-clip-text text-transparent">Counter</h2>
+            <div class="counter py-3 px-14 bg-[rgba(130,144,255,0.4)] border-[1px] text-violet-950 border-red-300 text-5xl font-bold rounded-lg">0</div>
+            <div class=" flex gap-5">
+                <button class="btn-counter decrease bg-yellow-200 py-1 border-[1px] border-yellow-600 transition-all duration-200 ease-linear hover:bg-yellow-400 px-4 rounded-sm text-amber-950 font-bold">Decrease</button>
+                <button class="btn-counter reset bg-red-500 py-1 px-5 border-[1px] border-red-600 transition-all duration-200 ease-linear hover:bg-red-400 rounded-sm text-amber-950 font-bold">Rest</button>
+                <button class="btn-counter increase bg-blue-500 py-1 px-4 border-[1px] border-blue-600 transition-all duration-200 ease-linear hover:bg-blue-400 rounded-sm text-amber-950 font-bold">Increase</button>
+            </div>
+        </article>
+    </section>
+</body>
+<script src="./script.js"></script>
+</html>
